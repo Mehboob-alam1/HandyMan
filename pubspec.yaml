@@ -1,0 +1,29 @@
+name: handyman_app
+description: 365 Handyman mockup implementation (L1-L6). Images left as placeholders.
+publish_to: "none"
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  go_router: ^14.2.0
+  google_fonts: ^6.2.1
+  font_awesome_flutter: ^10.7.0
+  file_picker: ^8.0.6
+  signature: ^5.5.0
+  path_provider: ^2.1.4
+  flutter_email_sender: ^6.0.3
+  url_launcher: ^6.3.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
